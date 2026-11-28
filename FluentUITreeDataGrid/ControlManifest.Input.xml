@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest>
+  <control namespace="FluentUITreeDataGrid" constructor="FluentUITreeDataGrid" version="1.0.0"
+           display-name-key="Fluent UI Tree Data Grid"
+           description-key="A standard Fluent UI data grid with expandable rows"
+           control-type="standard">
+    <external-service-usage enabled="false" />
+    <data-set name="dataset" display-name-key="Dataset" cds-data-set-options="displayCommandBar:true;displayViewSelector:true;displayQuickFind:true" />
+    <resources>
+      <code path="index.ts" order="1" />
+    </resources>
+  </control>
+</manifest>

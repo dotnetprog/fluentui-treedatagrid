@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "target": "es5",
+    "lib": ["es2020", "dom"],
+    "jsx": "react-jsx",
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "outDir": "./out"
+  },
+  "include": ["FluentUITreeDataGrid/**/*.ts", "FluentUITreeDataGrid/**/*.tsx", "FluentUITreeDataGrid/**/*.d.ts"]
+}
